@@ -75,7 +75,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 15 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 16 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -93,6 +93,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 62 | [Conditional Access Policy Review](https://github.com/inigogonzalezgarcia/62-conditional-access-policy-review) | Every Conditional Access policy next to a month of sign-ins: baseline gaps, report-only and idle policies, exclusions and break-glass, trusted locations, legacy auth |
 | 63 | [Sentinel Detection Coverage](https://github.com/inigogonzalezgarcia/63-sentinel-detection-coverage) | Sentinel analytics rules against the priority ATT&CK techniques: silent log sources, blind and failing rules, techniques with no working rule, noisy rules and slow triage |
 | 64 | [Linux AD Integration Health](https://github.com/inigogonzalezgarcia/64-linux-ad-integration-health) | Linux servers and desktops joined to Active Directory: broken trusts and shared computer accounts, SSSD, clock skew and DNS, open logins and sudo through AD groups |
+| 67 | [BitLocker Recovery Key Audit](https://github.com/inigogonzalezgarcia/67-bitlocker-recovery-key-audit) | BitLocker once a month: drives not encrypted or suspended, encrypted devices with no key in Entra ID or AD, keys read and not rotated, and a model that starts asking for its key |
 | 19 | [AD Infrastructure Health Check](https://github.com/inigogonzalezgarcia/19-ad-infra-health-check) | Weekly Active Directory check: DCs, replication, GPOs, privileged groups, krbtgt |
 
 </details>
