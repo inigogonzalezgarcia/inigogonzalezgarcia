@@ -53,7 +53,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 ### 🧰 The toolbox
 
 <details open>
-<summary><b>💻 Modern Workplace and endpoints</b> · 14 tools</summary>
+<summary><b>💻 Modern Workplace and endpoints</b> · 15 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -70,6 +70,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 48 | [New Starter Day-One Readiness](https://github.com/inigogonzalezgarcia/48-new-starter-day-one-readiness) | Everyone starting in the next ten days: account, licence, laptop, MFA, with a blocker per joiner |
 | 52 | [Endpoint Security Coverage](https://github.com/inigogonzalezgarcia/52-endpoint-security-coverage) | Every laptop protected? Intune, Defender, BitLocker keys, local admins and EPM reconciled |
 | 55 | [Printer Fleet Health](https://github.com/inigogonzalezgarcia/55-printer-fleet-health) | Printers down, stuck queues, consumables, cost per site, security and leases |
+| 68 | [Intune App Deployment Health](https://github.com/inigogonzalezgarcia/68-intune-app-deployment-health) | Intune apps once a month: failed installs and detection rules, install loops, superseded apps still assigned, old versions on the devices and package owners |
 | 05 | [IT Ops Console](https://github.com/inigogonzalezgarcia/05-it-ops-console) | One view for on-site IT operations, invite-only with MFA |
 
 </details>
