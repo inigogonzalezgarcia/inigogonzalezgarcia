@@ -77,7 +77,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 17 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 18 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -97,6 +97,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 64 | [Linux AD Integration Health](https://github.com/inigogonzalezgarcia/64-linux-ad-integration-health) | Linux servers and desktops joined to Active Directory: broken trusts and shared computer accounts, SSSD, clock skew and DNS, open logins and sudo through AD groups |
 | 67 | [BitLocker Recovery Key Audit](https://github.com/inigogonzalezgarcia/67-bitlocker-recovery-key-audit) | BitLocker once a month: drives not encrypted or suspended, encrypted devices with no key in Entra ID or AD, keys read and not rotated, and a model that starts asking for its key |
 | 69 | [PIM Role Activation Review](https://github.com/inigogonzalezgarcia/69-pim-role-activation-review) | Entra ID privileged roles every quarter: roles active permanently, apps and guests with roles, weak reasons and long activations, PIM settings and the emergency accounts |
+| 71 | [Certificate Expiry Tracker](https://github.com/inigogonzalezgarcia/71-certificate-expiry-tracker) | Certificates and credentials that expire: TLS endpoints, Entra ID app secrets and SAML signing, the internal CA, owners and a renewal calendar |
 | 19 | [AD Infrastructure Health Check](https://github.com/inigogonzalezgarcia/19-ad-infra-health-check) | Weekly Active Directory check: DCs, replication, GPOs, privileged groups, krbtgt |
 
 </details>
