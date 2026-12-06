@@ -139,6 +139,7 @@
 <rect x="727" y="58" width="10" height="18" rx="2" fill="#0969da"/>
 <rect x="763" y="58" width="10" height="18" rx="2" fill="#0969da"/>
 <rect x="943" y="58" width="10" height="18" rx="2" fill="#0969da"/>
+<rect x="1003" y="58" width="10" height="18" rx="2" fill="#0969da"/>
 <line x1="12" y1="82" x2="1314" y2="82" stroke="#d1d9e0" stroke-width="1"/>
 <rect x="12" y="92.0" width="10" height="10" rx="2" fill="#8250df"/>
 <text x="28" y="102.0" font-size="14" fill="#1f2328">Identity &amp; security</text>
