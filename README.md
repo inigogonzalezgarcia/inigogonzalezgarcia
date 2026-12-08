@@ -152,7 +152,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🏬 Sector tools: retail, hospitality, automotive, trading</b> · 6 tools</summary>
+<summary><b>🏬 Sector tools: retail, hospitality, automotive, trading</b> · 7 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -162,6 +162,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 42 | [Retail Store IT Health](https://github.com/inigogonzalezgarcia/42-retail-store-it-health) | Stores with no IT on site: lines, 4G backup, devices and a visit list per technician |
 | 59 | [Market Data Entitlement Review](https://github.com/inigogonzalezgarcia/59-market-data-entitlement-review) | Who sees which market data on LSEG and Bloomberg, leavers still entitled, packages nobody uses, the invoice against entitlements and what to switch off before the cut-off |
 | 60 | [FIX Session Health](https://github.com/inigogonzalezgarcia/60-fix-session-health) | FIX sessions per counterparty over the week: drops, refused logons, sequence gaps and resets, missed heartbeats, rejects, latency, and what to check before the open |
+| 75 | [Market Data Feed Health](https://github.com/inigogonzalezgarcia/75-market-data-feed-health) | A weekly review of LSEG RTDS and Bloomberg B-PIPE feeds: frozen and stale prices, latency, server drops with nothing to take over and unused subscriptions by desk |
 
 </details>
 
