@@ -78,7 +78,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 19 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 20 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -100,6 +100,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 69 | [PIM Role Activation Review](https://github.com/inigogonzalezgarcia/69-pim-role-activation-review) | Entra ID privileged roles every quarter: roles active permanently, apps and guests with roles, weak reasons and long activations, PIM settings and the emergency accounts |
 | 71 | [Certificate Expiry Tracker](https://github.com/inigogonzalezgarcia/71-certificate-expiry-tracker) | Certificates and credentials that expire: TLS endpoints, Entra ID app secrets and SAML signing, the internal CA, owners and a renewal calendar |
 | 74 | [Exchange Online Mail Flow Review](https://github.com/inigogonzalezgarcia/74-exchange-online-mail-flow-review) | A monthly Exchange Online review: external forwarding, inbox rules that hide mail, transport rules that skip the spam filter, open connectors, shared mailboxes and quotas |
+| 76 | [SIEM Log Source Health](https://github.com/inigogonzalezgarcia/76-siem-log-source-health) | A weekly review of the log sources in Sentinel, Splunk and Google SecOps: silent sources and collectors, assets not connected, volume drops, parsing errors and delay |
 | 19 | [AD Infrastructure Health Check](https://github.com/inigogonzalezgarcia/19-ad-infra-health-check) | Weekly Active Directory check: DCs, replication, GPOs, privileged groups, krbtgt |
 
 </details>
