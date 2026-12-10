@@ -26,7 +26,7 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 **Focus:** IT operations in critical environments · Modern Workplace · ITSM and service delivery · Security and resilience · Automation and FinOps
 
-**Stack:** Python · PowerShell · Microsoft Graph · Microsoft 365 · Intune · Entra ID · Jamf · Azure · AWS · Cisco · Docker
+**Stack:** Python · PowerShell · Microsoft Graph · Microsoft 365 · Intune · Entra ID · Jamf · Citrix · SQL Server · Sentinel · Splunk · LSEG / Bloomberg · Azure · AWS · Cisco · Docker
 
 **How every tool is built:** it starts from a real problem I have dealt with, runs out of the box on fictional demo data, reads your own exports (CSV or a read-only script), and ends in a report, a one-page pack for the meeting where the decisions are taken, and a list of actions with an owner and a date. No employer code, data or systems.
 
@@ -59,6 +59,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | # | Tool | What it does |
 |---|---|---|
 | 02 | [Intune Device Compliance Report](https://github.com/inigogonzalezgarcia/02-intune-compliance-report) | Endpoint compliance at a glance for IT and management |
+| 05 | [IT Ops Console](https://github.com/inigogonzalezgarcia/05-it-ops-console) | One view for on-site IT operations, invite-only with MFA |
 | 17 | [Teams Rooms Fleet Health](https://github.com/inigogonzalezgarcia/17-teams-rooms-fleet-health) | Which meeting rooms will fail today, from Microsoft Graph, the room register and the bookings |
 | 18 | [MECM + Intune Co-management Tracker](https://github.com/inigogonzalezgarcia/18-mecm-intune-comanagement-tracker) | Real co-management state, Windows 11 waves and go/no-go gates for the next slider move |
 | 21 | [Apple Fleet Audit](https://github.com/inigogonzalezgarcia/21-apple-fleet-audit) | Weekly Jamf Pro review: tokens, OS currency, FileVault, stale check-ins, VIP devices first |
@@ -73,7 +74,6 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 55 | [Printer Fleet Health](https://github.com/inigogonzalezgarcia/55-printer-fleet-health) | Printers down, stuck queues, consumables, cost per site, security and leases |
 | 68 | [Intune App Deployment Health](https://github.com/inigogonzalezgarcia/68-intune-app-deployment-health) | Intune apps once a month: failed installs and detection rules, install loops, superseded apps still assigned, old versions on the devices and package owners |
 | 73 | [Citrix VDI Session Health](https://github.com/inigogonzalezgarcia/73-citrix-vdi-session-health) | A weekly Citrix review: logon duration and its slow phase, failed sessions, unregistered and forgotten machines, images and VDAs, capacity at the peak and old clients |
-| 05 | [IT Ops Console](https://github.com/inigogonzalezgarcia/05-it-ops-console) | One view for on-site IT operations, invite-only with MFA |
 
 </details>
 
@@ -83,6 +83,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | # | Tool | What it does |
 |---|---|---|
 | 03 | [Entra ID Identity Hygiene Audit](https://github.com/inigogonzalezgarcia/03-entra-id-hygiene-audit) | Inactive accounts, stale guests and users without MFA |
+| 19 | [AD Infrastructure Health Check](https://github.com/inigogonzalezgarcia/19-ad-infra-health-check) | Weekly Active Directory check: DCs, replication, GPOs, privileged groups, krbtgt |
 | 20 | [Entra SSO App Audit](https://github.com/inigogonzalezgarcia/20-entra-sso-app-audit) | SAML certificates and secrets about to expire, owners, MFA coverage and risky consents |
 | 25 | [Security Controls Evidence](https://github.com/inigogonzalezgarcia/25-security-controls-evidence) | One control register mapped to ISO 27001, NIS2 and GDPR, with an audit pack |
 | 26 | [OT Segmentation Lab](https://github.com/inigogonzalezgarcia/26-ot-segmentation-lab) | Lab: a plant network checked against Purdue and IEC 62443 zones and conduits |
@@ -101,7 +102,6 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 71 | [Certificate Expiry Tracker](https://github.com/inigogonzalezgarcia/71-certificate-expiry-tracker) | Certificates and credentials that expire: TLS endpoints, Entra ID app secrets and SAML signing, the internal CA, owners and a renewal calendar |
 | 74 | [Exchange Online Mail Flow Review](https://github.com/inigogonzalezgarcia/74-exchange-online-mail-flow-review) | A monthly Exchange Online review: external forwarding, inbox rules that hide mail, transport rules that skip the spam filter, open connectors, shared mailboxes and quotas |
 | 76 | [SIEM Log Source Health](https://github.com/inigogonzalezgarcia/76-siem-log-source-health) | A weekly review of the log sources in Sentinel, Splunk and Google SecOps: silent sources and collectors, assets not connected, volume drops, parsing errors and delay |
-| 19 | [AD Infrastructure Health Check](https://github.com/inigogonzalezgarcia/19-ad-infra-health-check) | Weekly Active Directory check: DCs, replication, GPOs, privileged groups, krbtgt |
 
 </details>
 
@@ -131,9 +131,9 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 
 | # | Tool | What it does |
 |---|---|---|
+| 08 | [Edge Health & SLO Monitor](https://github.com/inigogonzalezgarcia/08-edge-health-slo-monitor) | DNS, TLS and HTTP probes with SLOs, burn-rate alerts and incident reviews |
 | 32 | [Backup Restore Test Tracker](https://github.com/inigogonzalezgarcia/32-backup-restore-test-tracker) | Would backups bring systems back? RPO, offsite copies, restore tests and DR exercises |
 | 35 | [Private Cloud Capacity Review](https://github.com/inigogonzalezgarcia/35-private-cloud-capacity-review) | N+1 headroom per cluster and the month it runs out, for vSphere and Nutanix |
-| 08 | [Edge Health & SLO Monitor](https://github.com/inigogonzalezgarcia/08-edge-health-slo-monitor) | DNS, TLS and HTTP probes with SLOs, burn-rate alerts and incident reviews |
 | 58 | [Business Impact Analysis](https://github.com/inigogonzalezgarcia/58-business-impact-analysis) | MTPD and recovery objectives per process against what IT, suppliers and people can really do, DR tests and recovery order |
 | 70 | [SQL Server Maintenance Review](https://github.com/inigogonzalezgarcia/70-sql-server-maintenance-review) | SQL Server once a month: full and log backups by tier, restore tests, DBCC CHECKDB, failing Agent jobs, availability groups, versions and sysadmin |
 
@@ -193,7 +193,7 @@ Hands-on labs that take my infrastructure and operations experience into cloud n
 
 | | What it is |
 |---|---|
-| **[SysAdmin Desks](https://sysadmindesksbyigg.pages.dev)**<br>[repo](https://github.com/inigogonzalezgarcia/sysadmindesksbyigg) · [story](https://inigogonzalezgarcia.github.io/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesksbyigg.pages.dev/tickets/) | Free IT support simulator (EN/ES): first- and second-line tickets with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
+| **[SysAdmin Desks](https://sysadmindesksbyigg.pages.dev)**<br>[repo](https://github.com/inigogonzalezgarcia/sysadmindesksbyigg) · [story](https://inigogonzalezgarcia.github.io/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesksbyigg.pages.dev/tickets/) | Free IT support simulator (EN/ES): tickets from intern to CIO, decision cases included, with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
 
 ---
 
