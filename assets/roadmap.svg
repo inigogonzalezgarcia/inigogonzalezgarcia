@@ -177,6 +177,7 @@
 <rect x="895" y="118" width="10" height="18" rx="2" fill="#bf3989"/>
 <rect x="907" y="118" width="10" height="18" rx="2" fill="#bf3989"/>
 <rect x="991" y="118" width="10" height="18" rx="2" fill="#bf3989"/>
+<rect x="1099" y="118" width="10" height="18" rx="2" fill="#bf3989"/>
 <line x1="12" y1="142" x2="1314" y2="142" stroke="#d1d9e0" stroke-width="1"/>
 <rect x="12" y="152.0" width="10" height="10" rx="2" fill="#1a7f37"/>
 <text x="28" y="162.0" font-size="14" fill="#1f2328">Infrastructure</text>
@@ -214,8 +215,8 @@
 <rect x="259" y="238" width="10" height="18" rx="2" fill="#57606a"/>
 <rect x="307" y="238" width="10" height="18" rx="2" fill="#57606a"/>
 <line x1="12" y1="262" x2="1314" y2="262" stroke="#d1d9e0" stroke-width="1"/>
-<line x1="1104.0" y1="4" x2="1104.0" y2="268" stroke="#cf222e" stroke-width="2"/>
-<text x="1104.0" y="282" font-size="12" font-weight="700" text-anchor="middle" fill="#cf222e">Today · 14 Dec</text>
+<line x1="1116.0" y1="4" x2="1116.0" y2="268" stroke="#cf222e" stroke-width="2"/>
+<text x="1116.0" y="282" font-size="12" font-weight="700" text-anchor="middle" fill="#cf222e">Today · 15 Dec</text>
 <rect x="12" y="282" width="10" height="10" rx="2" fill="#57606a"/><text x="27" y="292" font-size="12" fill="#59636e">published (a number = several that day)</text>
 <rect x="292" y="282" width="10" height="10" rx="2" fill="none" stroke="#57606a" stroke-dasharray="2 2"/><text x="307" y="292" font-size="12" fill="#59636e">planned</text>
 </svg>
