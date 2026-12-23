@@ -109,7 +109,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🛠️ ITSM and service delivery</b> · 14 tools</summary>
+<summary><b>🛠️ ITSM and service delivery</b> · 15 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -127,6 +127,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 66 | [Grafana Alert Hygiene Review](https://github.com/inigogonzalezgarcia/66-grafana-alert-hygiene) | Grafana alerting once a month: owners, severities and runbooks, critical alerts that page nobody, noisy and blind rules, and the incidents users reported first |
 | 72 | [Service Desk Backlog & Ageing](https://github.com/inigogonzalezgarcia/72-service-desk-backlog-ageing) | A weekly backlog review: flow in and out, age and SLA, stuck and bouncing tickets, reopens, repeat demand and load per team, including suppliers and offshore teams |
 | 77 | [Release Readiness Review](https://github.com/inigogonzalezgarcia/77-release-readiness-review) | Before each go-live: tests and open defects, a rehearsed rollback that fits the window, CAB approval, freezes and clashes, service acceptance, service desk and users, and the review after |
+| 82 | [Runbook Freshness Review](https://github.com/inigogonzalezgarcia/82-runbook-freshness-review) | Runbooks every month: critical services with none, runbooks that failed in an incident or fell behind a change, owners who left, broken links and passwords on the page |
 
 </details>
 
