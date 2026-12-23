@@ -79,7 +79,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 21 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 22 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -104,6 +104,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 74 | [Exchange Online Mail Flow Review](https://github.com/inigogonzalezgarcia/74-exchange-online-mail-flow-review) | A monthly Exchange Online review: external forwarding, inbox rules that hide mail, transport rules that skip the spam filter, open connectors, shared mailboxes and quotas |
 | 76 | [SIEM Log Source Health](https://github.com/inigogonzalezgarcia/76-siem-log-source-health) | A weekly review of the log sources in Sentinel, Splunk and Google SecOps: silent sources and collectors, assets not connected, volume drops, parsing errors and delay |
 | 79 | [Firewall Rule Review](https://github.com/inigogonzalezgarcia/79-firewall-rule-review) | FortiGate rules every month: rules open to the Internet, any-any and expired rules, logging and security profiles, unused and shadowed rules, owners, recertification and admin access |
+| 81 | [Privileged Account Vault Review](https://github.com/inigogonzalezgarcia/81-privileged-account-vault-review) | Privileged access every month: accounts outside the vault, failing and switched-off rotations, logons with no checkout, leavers in safes and local admin rights |
 
 </details>
 
