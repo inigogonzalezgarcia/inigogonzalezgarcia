@@ -203,6 +203,14 @@ Hands-on labs that take my infrastructure and operations experience into cloud n
 
 ---
 
+### 🎧 Side project
+
+| | What it is |
+|---|---|
+| **[EMSS · Electronic Music Session Studio](https://emss-studio.pages.dev)** | Web studio that turns your own tracks into a mixed DJ set (màkina, hardcore, hardstyle, hard techno, techno): it orders them by key, tempo and energy, picks each transition by style and renders the mix in the browser. Your first set is free. Built on Cloudflare Pages, Workers, D1 and R2 |
+
+---
+
 ### 🧭 Where the ideas come from
 
 | Period | Role | Environment |
