@@ -132,7 +132,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🏗️ Infrastructure and resilience</b> · 6 tools</summary>
+<summary><b>🏗️ Infrastructure and resilience</b> · 7 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -142,6 +142,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 58 | [Business Impact Analysis](https://github.com/inigogonzalezgarcia/58-business-impact-analysis) | MTPD and recovery objectives per process against what IT, suppliers and people can really do, DR tests and recovery order |
 | 70 | [SQL Server Maintenance Review](https://github.com/inigogonzalezgarcia/70-sql-server-maintenance-review) | SQL Server once a month: full and log backups by tier, restore tests, DBCC CHECKDB, failing Agent jobs, availability groups, versions and sysadmin |
 | 78 | [Comms Room & UPS Health](https://github.com/inigogonzalezgarcia/78-comms-room-ups-health) | A monthly review of the comms rooms: UPS batteries, runtime, load and self-tests, temperature and humidity, rack power and single feeds, and the Device42 inventory |
+| 83 | [WAN & Connectivity Provider Review](https://github.com/inigogonzalezgarcia/83-wan-connectivity-provider-review) | Circuits and carriers every month: backups that share a duct or were never tested, months below the SLA, credits to claim, full lines and voice drops, and notice dates |
 
 </details>
 
