@@ -199,6 +199,7 @@
 <rect x="619" y="178" width="10" height="18" rx="2" fill="#9a6700"/>
 <rect x="703" y="178" width="10" height="18" rx="2" fill="#9a6700"/>
 <rect x="751" y="178" width="10" height="18" rx="2" fill="#9a6700"/>
+<rect x="1243" y="178" width="10" height="18" rx="2" fill="#9a6700"/>
 <line x1="12" y1="202" x2="1314" y2="202" stroke="#d1d9e0" stroke-width="1"/>
 <rect x="12" y="212.0" width="10" height="10" rx="2" fill="#bc4c00"/>
 <text x="28" y="222.0" font-size="14" fill="#1f2328">Sector tools</text>
