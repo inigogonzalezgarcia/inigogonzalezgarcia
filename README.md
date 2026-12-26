@@ -147,7 +147,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>💶 Cost, contracts and value</b> · 5 tools</summary>
+<summary><b>💶 Cost, contracts and value</b> · 6 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -156,6 +156,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 43 | [Azure Cost Right-Sizing Review](https://github.com/inigogonzalezgarcia/43-azure-cost-rightsizing) | VMs to resize, waste, reservations and savings plans, showback per cost centre |
 | 50 | [SaaS & Licence Spend Review](https://github.com/inigogonzalezgarcia/50-saas-licence-spend-review) | Licences and SaaS paid for against what is used, with the saving of every action |
 | 54 | [IT Business Case Builder](https://github.com/inigogonzalezgarcia/54-it-business-case-builder) | Options, NPV and payback for an IT business case |
+| 84 | [IT Showback & Chargeback](https://github.com/inigogonzalezgarcia/84-it-showback-chargeback) | Cloud and licence cost shared out by cost centre, to the cent: money with no owner, unfair splits, invoices that do not match, unit costs and five conditions before charging |
 
 </details>
 
