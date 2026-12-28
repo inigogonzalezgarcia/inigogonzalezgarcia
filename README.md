@@ -133,7 +133,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🏗️ Infrastructure and resilience</b> · 7 tools</summary>
+<summary><b>🏗️ Infrastructure and resilience</b> · 8 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -144,6 +144,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 70 | [SQL Server Maintenance Review](https://github.com/inigogonzalezgarcia/70-sql-server-maintenance-review) | SQL Server once a month: full and log backups by tier, restore tests, DBCC CHECKDB, failing Agent jobs, availability groups, versions and sysadmin |
 | 78 | [Comms Room & UPS Health](https://github.com/inigogonzalezgarcia/78-comms-room-ups-health) | A monthly review of the comms rooms: UPS batteries, runtime, load and self-tests, temperature and humidity, rack power and single feeds, and the Device42 inventory |
 | 83 | [WAN & Connectivity Provider Review](https://github.com/inigogonzalezgarcia/83-wan-connectivity-provider-review) | Circuits and carriers every month: backups that share a duct or were never tested, months below the SLA, credits to claim, full lines and voice drops, and notice dates |
+| 86 | [vSphere VM Hygiene](https://github.com/inigogonzalezgarcia/86-vsphere-vm-hygiene) | Old vSphere snapshots: which ones fit when they are deleted and in what order, when each datastore fills, machines off for months and VMware Tools |
 
 </details>
 
