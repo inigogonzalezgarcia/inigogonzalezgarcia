@@ -3,7 +3,7 @@
   "end": "2026-12-31",
   "timezone": "Europe/Madrid",
   "posts_url": "https://raw.githubusercontent.com/inigogonzalezgarcia/inigogonzalezgarcia.github.io/main/src/posts.py",
-  "blog": "https://inigogonzalezgarcia.github.io/blog/",
+  "blog": "https://inigogonzalezgarcia.com/blog/",
   "planned": [
     {
       "n": "58",
@@ -92,5 +92,5 @@
       "color": "#57606a"
     }
   ],
-  "page": "https://inigogonzalezgarcia.github.io/inigogonzalezgarcia/"
+  "page": "https://inigogonzalezgarcia.com/inigogonzalezgarcia/"
 }

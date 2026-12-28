@@ -7,9 +7,9 @@
 I lead distributed IT teams across countries and time zones and stay hands-on with infrastructure, endpoints and service delivery.<br>
 This GitHub is where I turn what that work teaches me into small, practical tools anyone can run.
 
-[![Website](https://img.shields.io/badge/Website-inigogonzalezgarcia.github.io-0b1f2a?style=for-the-badge&logo=githubpages&logoColor=white)](https://inigogonzalezgarcia.github.io)
+[![Website](https://img.shields.io/badge/Website-inigogonzalezgarcia.com-0b1f2a?style=for-the-badge&logo=githubpages&logoColor=white)](https://inigogonzalezgarcia.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-igonzalez93-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igonzalez93)
-[![SysAdmin Desks](https://img.shields.io/badge/SysAdmin_Desks-free_IT_support_simulator-b5541c?style=for-the-badge)](https://sysadmindesksbyigg.pages.dev)
+[![SysAdmin Desks](https://img.shields.io/badge/SysAdmin_Desks-free_IT_support_simulator-b5541c?style=for-the-badge)](https://sysadmindesks.com)
 
 <!-- COUNTS:START -->
 
@@ -36,9 +36,9 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 ### 🗺️ Roadmap to the end of 2026
 
-Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.github.io/blog/), by area. **80** published since 1 October. The red line is today; the chart updates itself.
+Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **80** published since 1 October. The red line is today; the chart updates itself.
 
-<a href="https://inigogonzalezgarcia.github.io/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October to 31 December 2026" width="100%"></a>
+<a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October to 31 December 2026" width="100%"></a>
 
 <p align="center"><sub>Click the chart for the interactive version: hover a cell to see the date and the area, click it to open the post.</sub></p>
 
@@ -203,7 +203,7 @@ Hands-on labs that take my infrastructure and operations experience into cloud n
 
 | | What it is |
 |---|---|
-| **[SysAdmin Desks](https://sysadmindesksbyigg.pages.dev)**<br>[repo](https://github.com/inigogonzalezgarcia/sysadmindesksbyigg) · [story](https://inigogonzalezgarcia.github.io/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesksbyigg.pages.dev/tickets/) | Free IT support simulator (EN/ES): tickets from intern to CIO, decision cases included, with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
+| **[SysAdmin Desks](https://sysadmindesks.com)**<br>[repo](https://github.com/inigogonzalezgarcia/sysadmindesksbyigg) · [story](https://inigogonzalezgarcia.com/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesks.com/tickets/) | Free IT support simulator (EN/ES): tickets from intern to CIO, decision cases included, with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
 
 ---
 
@@ -227,4 +227,4 @@ Hands-on labs that take my infrastructure and operations experience into cloud n
 
 ### ✉️ Customisation and contact
 
-Want one of these tools adapted to your environment? Use the contact form on [my website](https://inigogonzalezgarcia.github.io/about.html#contacto) or reach out on [LinkedIn](https://www.linkedin.com/in/igonzalez93).
+Want one of these tools adapted to your environment? Use the contact form on [my website](https://inigogonzalezgarcia.com/about.html#contacto) or reach out on [LinkedIn](https://www.linkedin.com/in/igonzalez93).

@@ -144,7 +144,7 @@ thead tr.d th.today{color:var(--today);font-weight:700}
 <p class="lead">__COUNT__ Hover a cell to see the date and the area; click it to open the post. Data from <a href="__BLOG__">the blog</a>, updated every few hours.</p>
 <div class="wrap"><table id="g">__TABLE__</table></div>
 <div class="legend"><span><i style="background:#57606a"></i>published (a number = several that day)</span><span><i style="border:1.5px dashed #57606a"></i>planned</span><span><i class="t"></i>today</span></div>
-<footer><a href="https://github.com/inigogonzalezgarcia">github.com/inigogonzalezgarcia</a> · <a href="https://inigogonzalezgarcia.github.io">inigogonzalezgarcia.github.io</a></footer>
+<footer><a href="https://github.com/inigogonzalezgarcia">github.com/inigogonzalezgarcia</a> · <a href="https://inigogonzalezgarcia.com">inigogonzalezgarcia.com</a></footer>
 </main><div id="tip"></div>
 <script>
 const DATA=__DATA__;
