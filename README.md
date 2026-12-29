@@ -204,7 +204,7 @@ Hands-on labs that take my infrastructure and operations experience into cloud n
 
 | | What it is |
 |---|---|
-| **[SysAdmin Desks](https://sysadmindesks.com)**<br>[repo](https://github.com/inigogonzalezgarcia/sysadmindesksbyigg) · [story](https://inigogonzalezgarcia.com/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesks.com/tickets/) | Free IT support simulator (EN/ES): tickets from intern to CIO, decision cases included, with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
+| **[SysAdmin Desks](https://sysadmindesks.com)**<br>[README](https://github.com/inigogonzalezgarcia/sysadmindesks) · [story](https://inigogonzalezgarcia.com/blog/sysadmindesksbyigg.html) · [all 193 tickets](https://sysadmindesks.com/tickets/) | Free IT support simulator (EN/ES): tickets from intern to CIO, decision cases included, with SLA, a console, a simulated Active Directory and desktop, a network room with Cisco, Aruba and FortiGate CLIs, shipments and RMA, labs, a library and a career profile. A tempting fix that does not close the ticket, and a work note that gets marked |
 
 ---
 
