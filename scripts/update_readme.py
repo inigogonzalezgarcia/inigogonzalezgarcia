@@ -3,10 +3,10 @@ version (docs/index.html, served by GitHub Pages).
 
 The chart has the days from `start` to `end` on the X axis (months above, days below) and the toolbox areas on the Y axis.
 Every repo sits in its area on the date of its blog post; planned repos are dashed until their post exists; a red line marks
-today (Europe/Madrid). Sources: the blog posts in the website repo (src/posts.py: number, repo and date), the toolbox sections
+today (Europe/Madrid). Sources: the public blog page (its structured data lists every post: number, repo and date), the toolbox sections
 of this README (which area each repo belongs to and its name) and roadmap.json (dates, areas and names of the planned repos).
 Standard library only. Run by .github/workflows/update-readme.yml every few hours; `python scripts/update_readme.py` locally
-(`--today=YYYY-MM-DD` and a local posts.py path are accepted for testing)."""
+(`--today=YYYY-MM-DD` and a local copy of the blog page are accepted for testing)."""
 from __future__ import annotations
 
 import html
@@ -26,9 +26,20 @@ e = html.escape
 
 
 def read_posts(url: str, local: str | None) -> dict[str, tuple[str, date]]:
-    text = Path(local).read_text(encoding="utf-8") if local else urllib.request.urlopen(url, timeout=30).read().decode("utf-8")
-    out = {n: (repo, date.fromisoformat(d)) for n, repo, d in
-           re.findall(r'dict\(n="(\d+)", repo="([^"]+)", date="(\d{4}-\d{2}-\d{2})"', text)}
+    if local:
+        text = Path(local).read_text(encoding="utf-8")
+    else:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; profile-readme; +https://github.com/inigogonzalezgarcia)"})
+        with urllib.request.urlopen(req, timeout=30) as res:
+            text = res.read().decode("utf-8")
+    out = {}
+    for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', text, re.S):
+        data = json.loads(block)
+        for node in data.get("@graph", [data]):
+            for post in node.get("blogPost", []):
+                hit = re.search(r"/((\d+)-[^/]+)\.html$", post["url"])
+                if hit:
+                    out[hit.group(2)] = (hit.group(1), date.fromisoformat(post["datePublished"][:10]))
     if len(out) < 10:
         raise SystemExit(f"only {len(out)} posts read from {local or url}: not touching anything")
     return out

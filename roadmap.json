@@ -2,7 +2,7 @@
   "start": "2026-10-01",
   "end": "2026-12-31",
   "timezone": "Europe/Madrid",
-  "posts_url": "https://raw.githubusercontent.com/inigogonzalezgarcia/inigogonzalezgarcia.github.io/main/src/posts.py",
+  "posts_url": "https://inigogonzalezgarcia.com/blog/",
   "blog": "https://inigogonzalezgarcia.com/blog/",
   "planned": [
     {
