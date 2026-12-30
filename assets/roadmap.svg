@@ -229,5 +229,4 @@
 <line x1="1296.0" y1="4" x2="1296.0" y2="268" stroke="#cf222e" stroke-width="2"/>
 <text x="1296.0" y="282" font-size="12" font-weight="700" text-anchor="middle" fill="#cf222e">Today · 30 Dec</text>
 <rect x="12" y="282" width="10" height="10" rx="2" fill="#57606a"/><text x="27" y="292" font-size="12" fill="#59636e">published (a number = several that day)</text>
-<rect x="292" y="282" width="10" height="10" rx="2" fill="none" stroke="#57606a" stroke-dasharray="2 2"/><text x="307" y="292" font-size="12" fill="#59636e">planned</text>
 </svg>
