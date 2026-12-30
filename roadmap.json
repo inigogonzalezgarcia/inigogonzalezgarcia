@@ -2,56 +2,564 @@
   "start": "2026-10-01",
   "end": "2026-12-31",
   "timezone": "Europe/Madrid",
+  "rolling_from": "2027-01-01",
+  "months_back": 3,
+  "months_ahead": 3,
   "posts_url": "https://inigogonzalezgarcia.com/blog/",
   "blog": "https://inigogonzalezgarcia.com/blog/",
-  "planned": [
+  "page": "https://inigogonzalezgarcia.com/inigogonzalezgarcia/",
+  "possible_note": "In order, one a day from the first free day. An entry goes away when a repo NN-<slug> is published.",
+  "possible": [
     {
-      "n": "58",
-      "name": "Business Impact Analysis",
-      "question": "Which services the business cannot live without, their RTO and RPO, what they depend on, and whether backups and DR tests really meet them (ISO 22301)",
-      "date": "2026-11-29",
+      "slug": "avd-cloud-pc-health",
+      "name": "AVD & Cloud PC Health",
+      "question": "Which session hosts are down, which profiles fail to load and which Cloud PCs nobody uses",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "power-platform-governance",
+      "name": "Power Platform Governance",
+      "question": "Which flows and apps belong to people who left, and which connectors move data outside",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "oracle-database-health",
+      "name": "Oracle Database Health",
+      "question": "Which tablespaces fill up first, which backups failed and which sessions block the rest",
       "area": "Infrastructure"
     },
     {
-      "n": "59",
-      "name": "Market Data Entitlement Review",
-      "question": "Who can see which market data on LSEG and Bloomberg platforms, entitlements nobody uses, leavers still entitled and what to switch off before the next invoice",
-      "date": "2026-12-05",
-      "area": "Sector tools"
+      "slug": "greenops-it-footprint",
+      "name": "GreenOps IT Footprint",
+      "question": "How much energy idle servers and old devices use, and what to switch off first",
+      "area": "Cost & value"
     },
     {
-      "n": "60",
-      "name": "FIX Session Health",
-      "question": "Electronic trading connectivity per counterparty: session drops, sequence gaps, missed heartbeats, latency and the sessions to look at before the market opens",
-      "date": "2026-12-06",
-      "area": "Sector tools"
-    },
-    {
-      "n": "61",
-      "name": "Change Freeze & On-call Planner",
-      "question": "The Christmas freeze: changes that must land before it, exceptions inside it, and an on-call rota with no gaps, no single points of knowledge and the escalation path for each service",
-      "date": "2026-12-12",
+      "slug": "it-operations-year-review",
+      "name": "IT Operations Year in Review",
+      "question": "What changed in a year of incidents, changes and problems, and which decisions were kept",
       "area": "ITSM & service"
     },
     {
-      "n": "62",
-      "name": "Conditional Access Policy Review",
-      "question": "Entra ID Conditional Access policy by policy: users and apps that fall through the gaps, exclusions with no owner or end date, report-only policies forgotten in report-only",
-      "date": "2026-12-13",
+      "slug": "guest-access-review",
+      "name": "Guest Access Review",
+      "question": "Which external guests still get in, who invited them and what they see",
       "area": "Identity & security"
     },
     {
-      "n": "63",
-      "name": "Sentinel Detection Coverage",
-      "question": "Which attacks Microsoft Sentinel would actually see: data connectors that went quiet, analytic rules that never fire or never close, and coverage per technique",
-      "date": "2026-12-19",
+      "slug": "zos-smf-performance-review",
+      "name": "z/OS SMF Performance Review",
+      "question": "Which LPARs run short of CPU and which batch jobs finish late",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "android-fleet-review",
+      "name": "Android Fleet Review",
+      "question": "Which Android phones miss security patches or enrolled the wrong way",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "sla-ola-gap-review",
+      "name": "SLA & OLA Gap Review",
+      "question": "Which SLAs are lost inside our own teams before the user notices",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "contact-centre-queue-health",
+      "name": "Contact Centre Queue Health",
+      "question": "Which queues lose calls, at what time and with how many agents signed in",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "reservation-commitment-tracker",
+      "name": "Reservation & Commitment Tracker",
+      "question": "Which Azure reservations expire soon and which ones are half used",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "ansible-drift-lab",
+      "name": "Ansible Drift Lab",
+      "question": "What changed on the servers since the last playbook run",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "service-account-review",
+      "name": "Service Account Review",
+      "question": "Which service accounts have old passwords, too many rights or no owner",
       "area": "Identity & security"
     },
     {
-      "n": "64",
-      "name": "Linux AD Integration Health",
-      "question": "Linux servers and desktops joined to Active Directory: machines that lost the trust, Kerberos and time drift, sudo rights from AD groups, and hosts no one manages",
-      "date": "2026-12-20",
+      "slug": "ci-cd-pipeline-health",
+      "name": "CI/CD Pipeline Health",
+      "question": "Which pipelines fail for the same reason and which deployments nobody approved",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "company-portal-adoption",
+      "name": "Company Portal Adoption",
+      "question": "Which apps people could install themselves and still ask for by ticket",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "knowledge-base-gap-review",
+      "name": "Knowledge Base Gap Review",
+      "question": "Which tickets repeat with no article, and which articles nobody opens",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "joiner-leaver-reconciliation",
+      "name": "Joiner & Leaver Reconciliation",
+      "question": "Which leavers still have an active account, and for how many days",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "san-nas-capacity-review",
+      "name": "SAN & NAS Capacity Review",
+      "question": "Which volumes fill up first and which ones nobody has read in a year",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "teams-voice-quality-review",
+      "name": "Teams Call Quality Review",
+      "question": "Whether the bad calls come from one office, one Wi-Fi or one headset",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "trading-voice-line-health",
+      "name": "Trading Voice Line Health",
+      "question": "Which private voice lines drop and which desk notices first",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "service-request-catalogue",
+      "name": "Request Catalogue Review",
+      "question": "Which requests take too many approvals for what they are worth",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "telecom-bill-review",
+      "name": "Telecom Bill Review",
+      "question": "Which lines, SIMs and circuits are paid for and not used",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "ntlm-legacy-auth-tracker",
+      "name": "NTLM & Legacy Auth Tracker",
+      "question": "Which servers and apps still need NTLM before it is switched off",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "dhcp-scope-exhaustion",
+      "name": "DHCP Scope Forecast",
+      "question": "Which networks run out of addresses on a full office day",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "office-addin-inventory",
+      "name": "Office Add-in Inventory",
+      "question": "Which add-ins slow Excel down and which ones the desks cannot lose",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "vip-support-review",
+      "name": "VIP Support Review",
+      "question": "Whether the board gets faster support or only louder tickets",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "terraform-state-review",
+      "name": "Terraform State Review",
+      "question": "What exists in the cloud and in no Terraform file",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "sensitivity-label-adoption",
+      "name": "Sensitivity Label Adoption",
+      "question": "Which teams label their files and which labels nobody understands",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "wifi-site-survey-review",
+      "name": "Wi-Fi Coverage Review",
+      "question": "Which access points are overloaded and which corners have no signal",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "trading-desk-readiness",
+      "name": "Trading Desk Morning Check",
+      "question": "Whether every desk can price and trade before the market opens",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "macos-update-compliance",
+      "name": "macOS Update Compliance",
+      "question": "Which Macs are behind, for how long and what holds the update back",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "sharepoint-oversharing-review",
+      "name": "SharePoint Oversharing Review",
+      "question": "Which sites are open to everyone before Copilot finds them",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "hardware-refresh-budget",
+      "name": "Hardware Refresh Budget",
+      "question": "What next year's laptops will cost, month by month and by office",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "shift-handover-log",
+      "name": "Shift Handover Log",
+      "question": "What was left open at the end of each shift and who picked it up",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "load-balancer-pool-health",
+      "name": "Load Balancer Pool Health",
+      "question": "Which pools run on one node and nobody has noticed",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "phishing-report-triage",
+      "name": "Phishing Report Triage",
+      "question": "How long a reported email takes to be reviewed, and who else received it",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "driver-firmware-review",
+      "name": "Driver & Firmware Review",
+      "question": "Which laptop models run old BIOS and drivers behind repeated incidents",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "bgp-ospf-neighbour-review",
+      "name": "BGP & OSPF Neighbour Review",
+      "question": "Which routing neighbours flap, and which site has only one way out",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "pos-end-of-day-review",
+      "name": "POS End-of-day Review",
+      "question": "Which tills closed the day with a difference or did not close at all",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "csat-comment-review",
+      "name": "CSAT Comment Review",
+      "question": "What people complain about once the score is taken away",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "kubernetes-cost-lab",
+      "name": "Kubernetes Cost Lab",
+      "question": "What each namespace costs, and who pays for the idle part",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "gdpr-request-tracker",
+      "name": "GDPR Request Tracker",
+      "question": "Which data requests are close to the deadline and which system holds them up",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "shared-device-review",
+      "name": "Shared Device Review",
+      "question": "Which shared PCs and tablets are full, unsigned or used by one person",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "print-cost-review",
+      "name": "Print Cost Review",
+      "question": "Which printers cost more than they print",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "linux-patch-review",
+      "name": "Linux Patch Review",
+      "question": "Which Linux servers wait for a reboot after the last kernel patch",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "availability-report-builder",
+      "name": "Service Availability Report",
+      "question": "How many minutes each service was down, counted the way users felt it",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "risk-register-review",
+      "name": "IT Risk Register Review",
+      "question": "Which risks were accepted for one year and nobody looked at again",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "postgresql-mysql-health",
+      "name": "PostgreSQL & MySQL Health",
+      "question": "Which replicas fall behind and which tables grow without control",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "remote-access-vpn-health",
+      "name": "Remote Access VPN Health",
+      "question": "Who loses the VPN, from which provider and with which client version",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "store-opening-planner",
+      "name": "Store Opening Planner",
+      "question": "What is still missing two weeks before a shop opens",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "physical-access-review",
+      "name": "Physical Access Review",
+      "question": "Which badges open the comms room and belong to people who moved or left",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "capacity-trend-review",
+      "name": "Capacity Trend Review",
+      "question": "Which service runs out of room first and in which month",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "elastic-cluster-health",
+      "name": "Elastic Cluster Health",
+      "question": "Which indices eat the disk and how many days are left",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "software-audit-readiness",
+      "name": "Software Audit Readiness",
+      "question": "What would come out if the vendor audited us tomorrow",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "onedrive-known-folder-review",
+      "name": "OneDrive Known Folder Review",
+      "question": "Whose Desktop and Documents are still only on one laptop",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "velero-restore-lab",
+      "name": "Kubernetes Restore Lab",
+      "question": "Whether a deleted namespace really comes back, and in how long",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "cctv-recorder-health",
+      "name": "CCTV Recorder Health",
+      "question": "Which cameras stopped recording and how many days of video are kept",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "post-incident-action-tracker",
+      "name": "Post-incident Action Tracker",
+      "question": "Which actions agreed after an outage are still open six months later",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "iptv-guest-services",
+      "name": "Hotel IPTV Health",
+      "question": "Which rooms have no TV before the guest calls reception",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "hardware-out-of-band-review",
+      "name": "iDRAC & iLO Review",
+      "question": "Which servers have a failed part that only the iDRAC knows about",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "gpo-to-intune-planner",
+      "name": "GPO to Intune Planner",
+      "question": "Which group policies move to Intune, which clash and which can go",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "container-image-review",
+      "name": "Container Image Review",
+      "question": "Which images run as root, carry old packages or come from nowhere",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "file-share-cleanup",
+      "name": "File Share Cleanup",
+      "question": "Which folders nobody opens, who owns them and what can go",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "adoption-change-planner",
+      "name": "Adoption & Training Planner",
+      "question": "Which teams need training before a tool changes, and who tells them",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "cloud-tagging-review",
+      "name": "Cloud Tagging Review",
+      "question": "How much of the cloud bill cannot be assigned to anyone",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "endpoint-agent-overlap",
+      "name": "Endpoint Agent Overlap",
+      "question": "Which security agents overlap, which are missing and what they cost in CPU",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "packaging-request-tracker",
+      "name": "App Packaging Tracker",
+      "question": "How long an app takes from request to desktop, and where it waits",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "clinical-interface-health",
+      "name": "Clinical Interface Health",
+      "question": "Which messages between hospital systems stopped and since when",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "scheduled-task-inventory",
+      "name": "Scheduled Task Inventory",
+      "question": "Which scheduled tasks run with a leaver's account",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "sprint-ops-balance",
+      "name": "Sprint & Operations Balance",
+      "question": "How much of each sprint is eaten by unplanned support",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "local-llm-helpdesk-lab",
+      "name": "Local LLM Helpdesk Lab",
+      "question": "Whether a local model can sort tickets without sending data outside",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "copilot-agent-inventory",
+      "name": "Copilot Agent Inventory",
+      "question": "Which agents exist, what data they read and who answers for them",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "ubuntu-desktop-fleet",
+      "name": "Ubuntu Desktop Fleet Review",
+      "question": "Which Ubuntu desktops miss patches, encryption or the domain",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "message-queue-health",
+      "name": "Message Queue Health",
+      "question": "Which queues grow with nobody reading them",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "radius-wifi-auth-review",
+      "name": "RADIUS & Wi-Fi Auth Review",
+      "question": "Why some devices fail to join the corporate Wi-Fi every Monday",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "support-contract-overlap",
+      "name": "Support Contract Overlap",
+      "question": "Which hardware has two support contracts, and which has none",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "raci-coverage-check",
+      "name": "RACI Coverage Check",
+      "question": "Which services have two owners, or none",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "local-admin-epm-review",
+      "name": "Local Admin & EPM Review",
+      "question": "Who still has local admin and which elevation requests repeat every week",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "warranty-claim-tracker",
+      "name": "Warranty Claim Tracker",
+      "question": "Which warranty claims expire before anyone sends them",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "web-server-config-review",
+      "name": "Web Server Config Review",
+      "question": "Which sites on IIS, Nginx and Apache still accept old protocols",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "sql-permission-review",
+      "name": "Database Permission Review",
+      "question": "Who can read or change production data and has not signed in for months",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "access-request-lead-time",
+      "name": "Access Request Lead Time",
+      "question": "Where an access request waits: the manager, the owner or us",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "meeting-room-usage-review",
+      "name": "Meeting Room Usage Review",
+      "question": "Which rooms are booked and empty, and which ones need another screen",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "openshift-namespace-review",
+      "name": "OpenShift Namespace Review",
+      "question": "Which projects ask for more CPU than they ever use",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "observability-pipeline-lab",
+      "name": "Observability Pipeline Lab",
+      "question": "What to keep, sample or drop before logs become the biggest bill",
+      "area": "Cloud & GPU labs"
+    },
+    {
+      "slug": "keycloak-realm-review",
+      "name": "Keycloak Realm Review",
+      "question": "Which clients, roles and redirect addresses are open wider than needed",
+      "area": "Identity & security"
+    },
+    {
+      "slug": "it-budget-forecast",
+      "name": "IT Budget Forecast",
+      "question": "Whether the year closes on budget, seen in March and not in November",
+      "area": "Cost & value"
+    },
+    {
+      "slug": "ot-asset-inventory",
+      "name": "OT Asset Inventory",
+      "question": "Which plant machines are on the network and in no inventory",
+      "area": "Sector tools"
+    },
+    {
+      "slug": "monitoring-coverage-map",
+      "name": "Monitoring Coverage Map",
+      "question": "Which critical services would fail without a single alert",
+      "area": "ITSM & service"
+    },
+    {
+      "slug": "m365-service-health-log",
+      "name": "M365 Service Health Log",
+      "question": "Which Microsoft incidents reached our users and which were only noise",
+      "area": "Modern Workplace"
+    },
+    {
+      "slug": "office-move-planner",
+      "name": "Office Move Planner",
+      "question": "What has to work on Monday at eight after moving an office at the weekend",
+      "area": "Infrastructure"
+    },
+    {
+      "slug": "audit-evidence-calendar",
+      "name": "Audit Evidence Calendar",
+      "question": "Which evidence the auditor will ask for next month and is still missing",
       "area": "Identity & security"
     }
   ],
@@ -91,6 +599,5 @@
       "label": "Cloud & GPU labs",
       "color": "#57606a"
     }
-  ],
-  "page": "https://inigogonzalezgarcia.com/inigogonzalezgarcia/"
+  ]
 }
