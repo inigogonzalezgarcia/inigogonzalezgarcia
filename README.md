@@ -79,7 +79,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 23 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 24 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -106,6 +106,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 79 | [Firewall Rule Review](https://github.com/inigogonzalezgarcia/79-firewall-rule-review) | FortiGate rules every month: rules open to the Internet, any-any and expired rules, logging and security profiles, unused and shadowed rules, owners, recertification and admin access |
 | 81 | [Privileged Account Vault Review](https://github.com/inigogonzalezgarcia/81-privileged-account-vault-review) | Privileged access every month: accounts outside the vault, failing and switched-off rotations, logons with no checkout, leavers in safes and local admin rights |
 | 85 | [Purview DLP Review](https://github.com/inigogonzalezgarcia/85-purview-dlp-review) | A monthly Microsoft Purview review: what is protected against what was agreed, rules that stopped matching, false positives, overrides nobody looked at and files with no label |
+| 88 | [NIS2 Readiness Review](https://github.com/inigogonzalezgarcia/88-nis2-readiness-review) | Last year's incidents played against the 24 hours, the 72 hours and the month of NIS2: which ones would have been late, why, and the hours with nobody who can notify |
 
 </details>
 
