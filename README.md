@@ -13,7 +13,7 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 <!-- COUNTS:START -->
 
-| 🧰 **88** open-source projects | ✅ **2026** roadmap complete | 🎮 **1** free IT support simulator |
+| 🧰 **89** open-source projects | ✅ **2026** roadmap complete | 🎮 **1** free IT support simulator |
 |:---:|:---:|:---:|
 
 <!-- COUNTS:END -->
@@ -36,7 +36,7 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 ### 🗺️ Roadmap to the end of 2026
 
-Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **83** published since 1 October 2026. The red line is today; the chart updates itself.
+Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **84** published since 1 October 2026. The red line is today; the chart updates itself.
 
 <a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October 2026 to 31 December 2026" width="100%"></a>
 
@@ -45,7 +45,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 <p align="center">
 <img src="https://img.shields.io/badge/October-34_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="October: 34 tools ✓">
 <img src="https://img.shields.io/badge/November-28_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="November: 28 tools ✓">
-<img src="https://img.shields.io/badge/December-21_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="December: 21 tools ✓">
+<img src="https://img.shields.io/badge/December-22_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="December: 22 tools ✓">
 </p>
 
 <!-- ROADMAP:END -->
