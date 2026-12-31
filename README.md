@@ -54,7 +54,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 ### 🧰 The toolbox
 
 <details open>
-<summary><b>💻 Modern Workplace and endpoints</b> · 17 tools</summary>
+<summary><b>💻 Modern Workplace and endpoints</b> · 18 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -75,6 +75,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 68 | [Intune App Deployment Health](https://github.com/inigogonzalezgarcia/68-intune-app-deployment-health) | Intune apps once a month: failed installs and detection rules, install loops, superseded apps still assigned, old versions on the devices and package owners |
 | 73 | [Citrix VDI Session Health](https://github.com/inigogonzalezgarcia/73-citrix-vdi-session-health) | A weekly Citrix review: logon duration and its slow phase, failed sessions, unregistered and forgotten machines, images and VDAs, capacity at the peak and old clients |
 | 80 | [Windows 11 Migration Waves](https://github.com/inigogonzalezgarcia/80-windows-11-migration-waves) | A weekly Windows 11 migration review: devices to replace and firmware to fix before each wave, app blockers, wave progress and failures, ESU and releases out of servicing |
+| 89 | [AVD & Cloud PC Health](https://github.com/inigogonzalezgarcia/89-avd-cloud-pc-health) | Azure Virtual Desktop and Windows 365: the real seats for a busy morning, hosts left in drain mode, FSLogix profiles that will not open and Cloud PCs nobody uses |
 
 </details>
 
