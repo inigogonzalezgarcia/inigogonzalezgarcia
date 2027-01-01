@@ -36,9 +36,9 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 ### 🗺️ Roadmap: three months back, three months ahead
 
-Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **85** published since 1 October 2026. Shaded, 90 possible repos for the next three months, one a day: the order and the topics may change. The red line is today; the chart updates itself.
+Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **80** published since 2 October 2026. Shaded, 90 possible repos for the next three months, one a day: the order and the topics may change. The red line is today; the chart updates itself.
 
-<a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October 2026 to 1 April 2027" width="100%"></a>
+<a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 2 October 2026 to 2 April 2027" width="100%"></a>
 
 <p align="center"><sub>Click the chart for the interactive version: hover a cell to see the date and the area, click it to open the post.</sub></p>
 
