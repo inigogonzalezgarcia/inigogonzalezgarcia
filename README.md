@@ -92,7 +92,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 </details>
 
 <details>
-<summary><b>🔐 Identity, security, compliance and AI governance</b> · 24 tools</summary>
+<summary><b>🔐 Identity, security, compliance and AI governance</b> · 25 tools</summary>
 
 | # | Tool | What it does |
 |---|---|---|
@@ -120,6 +120,7 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 | 81 | [Privileged Account Vault Review](https://github.com/inigogonzalezgarcia/81-privileged-account-vault-review) | Privileged access every month: accounts outside the vault, failing and switched-off rotations, logons with no checkout, leavers in safes and local admin rights |
 | 85 | [Purview DLP Review](https://github.com/inigogonzalezgarcia/85-purview-dlp-review) | A monthly Microsoft Purview review: what is protected against what was agreed, rules that stopped matching, false positives, overrides nobody looked at and files with no label |
 | 88 | [NIS2 Readiness Review](https://github.com/inigogonzalezgarcia/88-nis2-readiness-review) | Last year's incidents played against the 24 hours, the 72 hours and the month of NIS2: which ones would have been late, why, and the hours with nobody who can notify |
+| 90 | [Power Platform Governance](https://github.com/inigogonzalezgarcia/90-power-platform-governance) | Power Platform once a month: flows and apps that stop when somebody leaves, connections signed by closed accounts, company data next to outside connectors and policies that stop nothing |
 
 </details>
 
