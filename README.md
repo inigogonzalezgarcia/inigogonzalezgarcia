@@ -13,7 +13,7 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 <!-- COUNTS:START -->
 
-| 🧰 **89** open-source projects | ✅ **2026** roadmap complete | 🎮 **1** free IT support simulator |
+| 🧰 **89** open-source projects | 🗓️ **91 possible** in the next 3 months | 🎮 **1** free IT support simulator |
 |:---:|:---:|:---:|
 
 <!-- COUNTS:END -->
@@ -34,11 +34,11 @@ This GitHub is where I turn what that work teaches me into small, practical tool
 
 <!-- ROADMAP:START -->
 
-### 🗺️ Roadmap to the end of 2026
+### 🗺️ Roadmap: three months back, three months ahead
 
-Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **84** published since 1 October 2026. The red line is today; the chart updates itself.
+Every repo on the day its post went out on [the blog](https://inigogonzalezgarcia.com/blog/), by area. **84** published since 1 October 2026. Shaded, 91 possible repos for the next three months, one a day: the order and the topics may change. The red line is today; the chart updates itself.
 
-<a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October 2026 to 31 December 2026" width="100%"></a>
+<a href="https://inigogonzalezgarcia.com/inigogonzalezgarcia/"><img src="assets/roadmap.svg" alt="Roadmap: every repo by area and day, from 1 October 2026 to 1 April 2027" width="100%"></a>
 
 <p align="center"><sub>Click the chart for the interactive version: hover a cell to see the date and the area, click it to open the post.</sub></p>
 
@@ -46,7 +46,19 @@ Every repo on the day its post went out on [the blog](https://inigogonzalezgarci
 <img src="https://img.shields.io/badge/October-34_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="October: 34 tools ✓">
 <img src="https://img.shields.io/badge/November-28_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="November: 28 tools ✓">
 <img src="https://img.shields.io/badge/December-22_tools_%E2%9C%93-2ea44f?style=for-the-badge" alt="December: 22 tools ✓">
+<img src="https://img.shields.io/badge/January-31_possible-e36209?style=for-the-badge" alt="January: 31 possible">
+<img src="https://img.shields.io/badge/February-28_possible-8b949e?style=for-the-badge" alt="February: 28 possible">
+<img src="https://img.shields.io/badge/March-31_possible-8b949e?style=for-the-badge" alt="March: 31 possible">
+<img src="https://img.shields.io/badge/April-1_possible-8b949e?style=for-the-badge" alt="April: 1 possible">
 </p>
+
+| # | Coming next | The question it answers |
+|---|---|---|
+| 90 | **Power Platform Governance** | Which flows and apps belong to people who left, and which connectors move data outside |
+| 91 | **Oracle Database Health** | Which tablespaces fill up first, which backups failed and which sessions block the rest |
+| 92 | **GreenOps IT Footprint** | How much energy idle servers and old devices use, and what to switch off first |
+| 93 | **IT Operations Year in Review** | What changed in a year of incidents, changes and problems, and which decisions were kept |
+| 94 | **Guest Access Review** | Which external guests still get in, who invited them and what they see |
 
 <!-- ROADMAP:END -->
 ---
